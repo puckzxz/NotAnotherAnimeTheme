@@ -902,6 +902,17 @@ nav[class*="sidebar_"] {
   background-color: rgb(var(--sm-glass-rgb) / 0.7) !important;
 }
 
+/* Forum post action bar (React to Post / Follow / link / jump to top): it
+   sticks to the top of an open post and its background is the chat gradient,
+   which the theme clears. Give it solid glass so the post's images do not show
+   through the buttons as they scroll under it. reactButtons_ exists only in
+   this bar; forumPostActionBar_ covers the pinned-message variant. */
+[class*="header_"]:has(> [class*="reactButtons_"]),
+[class*="forumPostActionBar_"] {
+  background: rgb(var(--sm-glass-rgb) / 0.94) !important;
+  border-bottom: 1px solid rgb(var(--sm-accent-rgb) / 0.25);
+}
+
 /* "PROTIP:" labels (Quick Switcher and other tips) in lavender, not green */
 [class^="pro_"],
 [class*=" pro_"] {
