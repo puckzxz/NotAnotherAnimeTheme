@@ -1,7 +1,7 @@
 /**
  * @name Sakurajima Mai Theme
  * @author takeisan24
- * @version 3.9.1
+ * @version 3.9.2
  * @description A calm lavender Sakurajima Mai theme for Discord (Vencord / BetterDiscord): wallpaper glass, solid popouts, Discord design tokens, Nitro- and plugin-friendly, accessible.
  * @source https://github.com/takeisan24/Sakurajima-Mai-Discord-Theme
  * @website https://github.com/takeisan24/Sakurajima-Mai-Discord-Theme
@@ -10,7 +10,7 @@
 
 /* Base pinned per release: a new URL on every version busts the week-long
    browser cache, and upstream changes land only after they are verified */
-@import url("https://cdn.jsdelivr.net/gh/takeisan24/Sakurajima-Mai-Discord-Theme@v3.9.1/build/v3/naat.v3.css");
+@import url("https://cdn.jsdelivr.net/gh/takeisan24/Sakurajima-Mai-Discord-Theme@v3.9.2/build/v3/naat.v3.css");
 
 /* ==========================================================================
    USER SETTINGS — edit only this block to customize the theme
@@ -556,7 +556,6 @@ nav[class*="sidebar_"] {
 }
 
 /* Folders keep the color the user picked; the open folder sits on lavender glass */
-[class*="expandedFolderBackground_"],
 [class*="folderGroupBackground_"] {
   background-color: rgb(var(--sm-accent-rgb) / 0.12) !important;
 }
